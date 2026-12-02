@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Titan One", "Fredoka", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Fredoka", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #071324;
+  color: #fff8ea;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Iconic Crash 1 chunky dark outline + hard arcade drop shadow */
+.crash-title-shadow {
+  text-shadow:
+    0 3px 0 #2d1203,
+    -1.5px -1.5px 0 #2d1203,
+    1.5px -1.5px 0 #2d1203,
+    -1.5px 1.5px 0 #2d1203,
+    1.5px 1.5px 0 #2d1203,
+    0 6px 14px rgba(0, 0, 0, 0.55);
+}
+
+.crash-label-shadow {
+  text-shadow:
+    0 2px 0 #240f04,
+    -1px -1px 0 #240f04,
+    1px -1px 0 #240f04,
+    -1px 1px 0 #240f04,
+    1px 1px 0 #240f04;
+}
+
+/* Crash 1 carved wooden crate / tropical stone panel */
+.crash-wood-panel {
+  background: linear-gradient(180deg, #5e3114 0%, #42200b 52%, #2e1506 100%);
+  border: 2px solid #c97a2b;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 222, 138, 0.32),
+    inset 0 -4px 0 rgba(26, 10, 2, 0.78),
+    0 12px 28px -8px rgba(0, 0, 0, 0.78);
+}
+
+/* Deep island ocean slate frame for menus and center square container */
+.crash-ocean-panel {
+  background: linear-gradient(180deg, rgba(11, 33, 64, 0.92) 0%, rgba(7, 20, 40, 0.96) 100%);
+  border: 2px solid rgba(255, 184, 28, 0.48);
+  box-shadow:
+    inset 0 1px 0 rgba(125, 211, 252, 0.2),
+    0 16px 36px -12px rgba(0, 0, 0, 0.8);
+}
+
+/* Tactile Crash 1 arcade button */
+.crash-btn-orange {
+  background: linear-gradient(180deg, #ff9d1c 0%, #ff6b00 55%, #d94800 100%);
+  border: 2px solid #ffd452;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 248, 210, 0.48),
+    inset 0 -3px 0 rgba(110, 32, 0, 0.72),
+    0 6px 0 #421802,
+    0 10px 20px rgba(0, 0, 0, 0.45);
+}
+
+.crash-btn-orange:hover {
+  background: linear-gradient(180deg, #ffb038 0%, #ff7a14 55%, #e65100 100%);
+}
+
+.crash-btn-orange:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 248, 210, 0.35),
+    0 3px 0 #421802,
+    0 4px 10px rgba(0, 0, 0, 0.45);
+}
+
+.crash-btn-wood {
+  background: linear-gradient(180deg, #733d19 0%, #52280e 58%, #3a1a07 100%);
+  border: 2px solid #b8732a;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 216, 138, 0.25),
+    inset 0 -3px 0 rgba(24, 9, 2, 0.75),
+    0 5px 0 #230d02,
+    0 8px 16px rgba(0, 0, 0, 0.45);
+}
+
+.crash-btn-wood:hover {
+  background: linear-gradient(180deg, #864920 0%, #633213 58%, #47210a 100%);
+  border-color: #ffbe3b;
+}
+
+.crash-btn-wood:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 216, 138, 0.2),
+    0 2px 0 #230d02;
+}
+
+@keyframes cursorNudge {
+  0%, 100% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(4px);
+  }
+}
+
+.animate-cursor-nudge {
+  animation: cursorNudge 1.1s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cursor-nudge {
+    animation: none;
+  }
+}

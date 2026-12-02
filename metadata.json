@@ -1,0 +1,6 @@
+{
+  "name": "WumpaCore Profile UX",
+  "description": "Responsive Crash Bandicoot-inspired dynamic user profile UI/UX concept featuring a morphing holographic character core, character and search insights, and cross-device sample frames.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
